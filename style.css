@@ -42,3 +42,88 @@ main{flex:1;min-width:0}a{color:var(--accent);text-underline-offset:5px}a:hover{
 @media(max-width:580px){.wrap{width:calc(100% - 32px)}.header-inner{gap:8px 12px;padding-block:10px;min-height:0}.brand{font-size:17px;gap:9px}.brand-mark{width:30px;height:30px;flex-basis:30px}.site-header nav{order:3;width:100%;justify-content:space-between}.site-header nav a{flex:1;justify-content:center;padding:8px 6px;font-size:16px}.theme-switch{font-size:14px;gap:6px}.section-title{flex-direction:column;gap:12px}.page-hero h1{font-size:clamp(32px,8.5vw,47px)}.page-intro{font-size:19px}.project-card-body{padding:26px 22px}.project-card-visual{padding:18px 14px}.project-body{padding:24px 18px}.case-meta dl,.project-context dl{grid-template-columns:1fr}.case-meta dl{gap:18px}.scope-card,.verification-loop{padding:22px 18px}.work-record summary{grid-template-columns:1fr;gap:8px}.work-stage{text-align:left}.work-detail{padding:0 20px 20px}.verification-filters label{width:100%}.resume-item{grid-template-columns:1fr;gap:10px}.diagram-sources{grid-template-columns:1fr}.diagram-sources li:last-child{grid-column:auto}.capstone-diagram{padding:18px 14px}.figure-legend{padding:22px 18px}.figure-legend ul{grid-template-columns:1fr}.gallery figure{padding:12px}.gallery-controls{padding:12px;gap:8px}.gallery-controls button{min-width:72px;padding:8px 10px}.bivariate-legend{grid-template-columns:1fr}.collection-controls p{width:100%;margin:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 @media print{:root,[data-theme=light]{--black:white;--surface:white;--raised:#eee;--text:#111;--muted:#333;--accent:#500000;--line:#999}.site-header,.site-footer,.layer-controls,.page-contents,.project-navigation,.resume-actions,.theme-switch,.gallery-controls,.collection-controls{display:none!important}body::before{display:none}body{font-size:12pt}.wrap{width:100%}.print-name{display:block}.hero,.two-col,.project-body,.case-layout,.workflow{display:block}.case-meta{position:static}.gallery [data-slide]{display:block!important}a{color:#500000}.work-detail{padding:12px}.work-record summary{display:block}h2,h3{break-after:avoid}figure{break-inside:avoid}.table-scroll{overflow:visible}}
+
+/* Final feedback: original evidence on Home, readable role diagram. */
+.evidence-hero{padding:20px;border:1px solid var(--line);background:var(--surface)}
+.evidence-hero>a{display:block}
+.evidence-hero img{display:block;width:100%;height:auto;background:white}
+.featured-project .verification-loop{margin:0;padding:22px}
+.featured-project .loop-roles,.featured-project .loop-returns{grid-template-columns:1fr}
+.featured-project .loop-arrows{font-size:28px}
+.featured-project .loop-arrows span{display:inline;margin-left:12px}
+#results>h2{font:750 clamp(27px,3vw,39px)/1.15 var(--display);letter-spacing:-.04em;margin:0 0 28px}
+
+/* Internship evidence is text only; employer artifacts stay private. */
+.internship-results{align-items:stretch}
+.internship-results dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0}
+.internship-results dl>div{padding:20px;border-left:3px solid var(--maroon-line);background:var(--surface)}
+.internship-results dt{font:14px/1.6 var(--mono);color:var(--accent)}
+.internship-results dd{margin:12px 0 0;font-size:22px;line-height:1.4}
+.internship-results>p{font-size:16px;color:var(--muted);margin:0}
+@media(max-width:650px){.internship-results dl{grid-template-columns:1fr;gap:16px}}
+@media(max-width:580px){.hero h1{font-size:clamp(46px,15.5vw,76px)}.hero h1 span{white-space:nowrap}}
+
+/* Accepted reviewer changes: faster first read and legible evidence. */
+.hero{grid-template-columns:1fr 1.12fr;align-items:start;gap:44px;padding-block:48px}
+.hero h1{font-size:clamp(56px,6.5vw,90px)}
+.hero-feature{min-width:0}
+.hero-feature .section-title{margin-bottom:20px}
+.hero-feature .section-title h2{font-size:28px}
+.hero-feature .section-number{display:none}
+.hero-feature .project-body{display:block;padding:26px}
+.hero-feature .project-copy>dl{margin-top:20px}
+.hero-feature .project-copy dd{margin-bottom:20px}
+.hero-feature .featured-project h3{font-size:clamp(27px,2.5vw,35px)}
+.proof-point{border-left:3px solid var(--maroon-line);padding:14px 18px;background:var(--raised);margin:18px 0}
+.proof-point .eyebrow{margin-bottom:10px}
+.proof-point p:last-child{margin-bottom:0}
+.evidence-layout{display:grid;grid-template-columns:1.25fr 1fr;gap:30px;align-items:start}
+.home-evidence .figure-legend{margin-top:24px}
+.home-evidence .figure-legend ul{grid-template-columns:1fr}
+.home-findings h3{margin-top:0;font-size:25px}
+.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.project-card-body{padding:26px}
+.project-card-body h3{font-size:28px}
+.project-card-visual{padding:20px}
+.project-card-visual img{max-height:220px;object-fit:contain}
+.project-card-visual .card-label{font-size:14px}
+.compact-proof p{font-size:18px;margin:0}
+.internship-results dl{grid-template-columns:1fr;gap:12px}
+.internship-results dl>div{padding:12px 16px}
+.internship-results dd{font-size:20px;margin-top:6px}
+.caption,figcaption,.source-credit,.profile-art-credit,.scope-grid .caption{font-size:16px}
+.result-cards{display:none}
+.result-card{border:1px solid var(--line);border-top:3px solid var(--maroon-line);background:var(--surface);padding:22px;margin:0 0 24px}
+.result-card h3{margin:0 0 20px;font-size:25px;line-height:1.25}
+.result-card dt{font-size:16px;font-weight:700;color:var(--accent);margin-top:18px}
+.result-card dd{font-size:18px;margin:6px 0 0}
+@media(max-width:900px){.hero,.evidence-layout{grid-template-columns:1fr}.hero{gap:32px}.hero h1{font-size:clamp(46px,12vw,80px)}}
+@media(max-width:650px){.project-grid{grid-template-columns:1fr}#results .table-scroll{display:none}.result-cards{display:block}.project-card-body{padding:24px 20px}}
+@media(max-width:580px){.hero h1{font-size:clamp(46px,15.5vw,76px)}.hero-feature .project-body{padding:22px 18px}.evidence-hero{padding:12px}.hero-feature .featured-project h3{font-size:29px}}
+@media print{.hero{display:block}.hero-feature{margin-top:30px}#results .table-scroll{display:block}.result-cards{display:none}.project-grid,.evidence-layout{display:block}}
+
+/* Home's second project reuses the approved internship case. */
+.home-internship-card{display:grid;grid-template-columns:1.2fr 1fr}
+.home-internship-card .project-card-body{padding:32px}
+.home-internship-card h2{font-size:clamp(27px,3vw,38px);line-height:1.15;margin:0 0 22px}
+.home-internship-card .project-card-visual{border-top:0;border-left:1px solid var(--line);padding:28px}
+@media(max-width:750px){.home-internship-card{grid-template-columns:1fr}.home-internship-card .project-card-body{padding:24px 20px}.home-internship-card .project-card-visual{border-left:0;border-top:1px solid var(--line);padding:22px 20px}}
+
+/* Verified presentation coverage and the dated poster reconciliation. */
+.coverage-figure{margin:24px 0;padding:16px;border:1px solid var(--line);background:var(--surface)}
+.coverage-figure img{display:block;width:100%;height:auto}
+.coverage-figure figcaption{margin-top:14px;font-size:16px;line-height:1.6}
+.coverage-breakdown{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
+.coverage-breakdown>div{padding:20px;border-left:3px solid var(--maroon-line);background:var(--surface)}
+.coverage-breakdown dt{font-size:16px;color:var(--accent);line-height:1.5}
+.coverage-breakdown dd{font-size:30px;font-weight:700;margin:10px 0 0;line-height:1.2;font-variant-numeric:tabular-nums}
+.poster-breakdown{grid-template-columns:repeat(3,minmax(0,1fr))}
+.compact-proof>a{display:block;width:100%}
+.compact-proof .caption{font-size:16px}
+#role .verification-loop{margin-top:28px}
+@media(max-width:650px){.coverage-breakdown,.poster-breakdown{grid-template-columns:1fr}.coverage-figure{padding:10px}.coverage-breakdown>div{padding:18px 20px}}
+
+/* A collapsed research entry must not stretch to an open neighbor's height. */
+.scope-grid{align-items:start}
+.scope-grid>.case-detail{align-self:start;height:auto;margin:0}
+[aria-labelledby="workstreams"]>.scope-grid{grid-template-columns:minmax(0,1fr);gap:16px}
