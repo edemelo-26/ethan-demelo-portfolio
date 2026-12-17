@@ -127,3 +127,17 @@ main{flex:1;min-width:0}a{color:var(--accent);text-underline-offset:5px}a:hover{
 .scope-grid{align-items:start}
 .scope-grid>.case-detail{align-self:start;height:auto;margin:0}
 [aria-labelledby="workstreams"]>.scope-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+
+/* Frame a 430px square from the original 960px wide graduation photo. */
+.profile-headshot-graduation {
+  display: block;
+  overflow: hidden;
+}
+.profile-headshot-graduation img {
+  position: absolute;
+  width: 223.2558%;
+  max-width: none;
+  height: auto;
+  left: -60%;
+  top: -25.1163%;
+}
